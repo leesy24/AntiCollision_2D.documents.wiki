@@ -1,4 +1,5 @@
 참고: https://forum.ethereum.org/discussion/10443/how-to-disable-recovery-mode-in-windows-10
+참고: https://howtodic.com/150
 
 1. 윈도우즈 테스크바의 돋보기 아이콘 클릭
 1. 검색 창 표시됨
