@@ -16,4 +16,5 @@ Anti Collision 2D 응용프로그램 : [AntiCollision 2D](https://github.com/lee
 * [3. Ping에 대한 echo 기능 켜기](3.-Ping에-대한-echo-기능-켜기)
 * [4. 빠른 시작 켜기 옵션 끄기](4.-빠른-시작-켜기-옵션-끄기)
 * [5. CPU 사용량 줄이기](5.-CPU-사용량-줄이기)
-
+* [6. 구글 크롬 설치](6.-구글-크롬-설치)
+* [7. TightVNC 설치](7.-TightVNC-설치)
