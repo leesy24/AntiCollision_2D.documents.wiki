@@ -2,7 +2,7 @@ Welcome to the AntiCollision_2D.documents wiki!
 
 PC : [컴파일 테크놀리지 CPCV5-070WRB 터치패널PC/산업용 PC/산업용 컴퓨터](https://www.comfile.co.kr/shop/goods/goods_view.php?goodsno=356&category=013)<br>
 OS 이미지 : [OS image]()<br>
-AntiCollision 2D 응용프로그램 : [AntiCollision 2D](https://github.com/leesy24/AntiCollision_2D.application.windows32/releases)
+AntiCollision 2D 응용프로그램 : [AntiCollision 2D](https://github.com/leesy24/AntiCollision_2D.application.windows32/releases)<br>
 
 #### 새로운 PC에 WinClone을 이용하여 OS 이미지 설치
 * [1. WinClone을 이용한 OS 이미지 설치 방법](1.-WinClone을-이용한-OS-이미지-설치-방법)
