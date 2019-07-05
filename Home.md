@@ -10,7 +10,7 @@ Anti Collision 2D 응용프로그램 : [AntiCollision 2D](https://github.com/lee
 * [2. OS 이미지 설치 후 운영 체제 선택 화면이 나오지 않도록 필요없는 운영 체제 이미지 삭제하기](2.-OS-이미지-설치-후-운영-체제-선택-화면이-나오지-않도록-필요없는-운영-체제-이미지-삭제하기)
 * [3. 부팅 속도 높이기](3.-부팅-속도-높이기)
 * [4. Anti Collision 2D 응용프로그램 설치하기](4.-Anti-Collision-2D-응용프로그램-설치하기)
-* [5. 각 설비별 Anti Collision 2D용 config file들 설치하기](5.-각-설비별-Anti-Collision-2D용-config-file들-설치하기)
+* [5. 각 설비별 Anti Collision 2D용 config file 설치하기](5.-각-설비별-Anti-Collision-2D용-config-file-설치하기)
 * [6. 각 설비별 LAN 카드 설치 확인 및 설정](6.-각-설비별-LAN-카드-설치-확인-및-설정)
 
 #### OS 이미지 생성을 위해 새로운 산업용 PC에 진행할 작업
