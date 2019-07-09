@@ -1,7 +1,7 @@
 Welcome to the AntiCollision_2D.documents wiki!
 
 산업용 PC : [컴파일 테크놀리지 CPCV5-070WRB 터치패널PC/산업용 PC/산업용 컴퓨터](https://www.comfile.co.kr/shop/goods/goods_view.php?goodsno=356&category=013)<br>
-OS 이미지 : [OS image](https://www.filehosting.org/file/details/809644/2D-AntiCollision_OS_rel_20190705.zip)<br>
+OS 이미지 : [OS image](file:\\192.168.2.10\AntiCollision_2D.OS.images\AntiCollision_2D.OS.rel.windows10.32bit)<br>
 Anti Collision 2D 응용프로그램 : [AntiCollision 2D](https://github.com/leesy24/AntiCollision_2D.application.windows32/releases)<br>
 각 설비별 config 및 LAN 설정 자료 : [Configs](https://github.com/leesy24/AntiCollision_2D.documents)<br>
 
