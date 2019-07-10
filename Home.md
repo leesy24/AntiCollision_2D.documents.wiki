@@ -22,3 +22,4 @@ Anti Collision 2D 응용프로그램 : [AntiCollision 2D](https://github.com/lee
 * [6. Ping에 대한 echo 기능 켜기](6.-Ping에-대한-echo-기능-켜기)
 * [7. 빠른 시작 켜기 옵션 끄기](7.-빠른-시작-켜기-옵션-끄기)
 * [8. CPU 사용량 줄이기](8.-CPU-사용량-줄이기)
+* [9. Internet Explorer 기능 끄기](9.-Internet-Explorer-기능-끄기)
