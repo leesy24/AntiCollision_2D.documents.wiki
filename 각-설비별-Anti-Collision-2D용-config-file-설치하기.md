@@ -2,7 +2,7 @@
 * https://github.com/leesy24/AntiCollision_2D.documents
 * 광양 BLRC141의 경우 현재 버전은 A03 이지만 표시되는 최신 버전을 확인한다.
 [[images/Install_AC2D_Config/1.png]]
-#### 2. 해당 ppt 파일에서 마우스 오른쪽 키를 눌러 표시되는 메뉴의 "다른 이름으로 링크 저장(K)..." 클릭하여 ppt 파일 다운로드
+#### 2. 해당 ppt 파일을 더블 클릭하여 표시되는 화면의 "Download" 버튼을 클릭하여 ppt 파일 다운로드
 [[images/Install_AC2D_Config/2.png]]
 #### 3. 다운로드 받은 ppt 파일을 열어 config 파일이 있는 페이지로 이동하여 zip 파일 더블 클릭
 [[images/Install_AC2D_Config/3.png]]
